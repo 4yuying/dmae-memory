@@ -14,13 +14,13 @@
 
 ---
 
-## 安全なインストール手順（`v0.2.0`）
+## 安全なインストール手順（`v0.3.0`）
 
 インストール中にスクリプトは自動実行されません（[`install-manifest.json`](./install-manifest.json) 参照）。
 
-1. **読み取り専用で確認**（タグ `v0.2.0` 固定）:
+1. **読み取り専用で確認**（タグ `v0.3.0` 固定）:
    ```bash
-   git clone --branch v0.2.0 --depth 1 https://github.com/4yuying/dmae-memory.git
+   git clone --branch v0.3.0 --depth 1 https://github.com/4yuying/dmae-memory.git
    ```
 2. **バックアップ**: 既存の `MEMORY.md` を `MEMORY.backup.md` にコピー。
 3. **差分確認**: **Lite または フル版のどちらか 1 つ**を選び、既存の内容との差分を確認。

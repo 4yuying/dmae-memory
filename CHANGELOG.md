@@ -2,6 +2,13 @@
 
 All notable changes to `dmae-memory` are documented in this file.
 
+## [0.3.0] - 2026-12-25
+
+### Added
+- `skills/sleep-consolidation/SKILL.md` implementing the `T0 -> T1 -> T2` sleep-time memory promotion gate (awake capture → provisional draft → human-approved promotion; inspired by `mvplab-ai/agentdream` & `aydinnyunus/sleep`, MIT).
+- `docs/SCALING_WITH_QMD.md` guiding power users on scaling 100+ Markdown diaries/notes with local hybrid search (`tobi/qmd`, MIT).
+- Release checksums published as `SHA256SUMS.txt` on the `v0.3.0` GitHub Release.
+
 ## [0.2.0] - 2026-12-25
 
 ### Added

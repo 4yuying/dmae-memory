@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "module": "dmae-memory",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "autoExecuteScripts": false,
   "skills": [
     {
@@ -43,6 +43,13 @@
       "name": "memory-reflect",
       "source": "skills/memory-reflect/SKILL.md",
       "target": "~/workspace/custom-skills/memory-reflect/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "sleep-consolidation",
+      "source": "skills/sleep-consolidation/SKILL.md",
+      "target": "~/workspace/custom-skills/sleep-consolidation/SKILL.md",
       "required": false,
       "mode": "on-demand"
     }

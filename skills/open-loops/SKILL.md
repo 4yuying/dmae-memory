@@ -19,7 +19,7 @@ Beyond durable facts (`L0`) and working goals (`L1`), track conversational threa
 
 ## Allowed Operations
 Every update must map to one of three operations and keep a short verbatim `evidenceQuote`:
-1. **`add`**: Create a new active atom with `type`, `content`, `evidenceQuote`, and optional `expiresAt`.
+1. **`add`**: Create a new active atom with `type`, `content`, `evidenceQuote`, `valid_at` (when the event actually occurs), `recorded_at` (when mentioned), and optional `expiresAt`.
 2. **`supersede`**: When a newer statement updates or replaces an older atom, link the old one as `superseded` and keep the new one `active`.
 3. **`resolve`**: When the user finishes or closes an `open_loop` (e.g., "the interview went well!"), mark it `resolved` with the closing quote so you stop bringing it up.
 

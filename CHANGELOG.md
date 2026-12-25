@@ -2,6 +2,13 @@
 
 All notable changes to `dmae-memory` are documented in this file.
 
+## [0.2.0] - 2026-12-25
+
+### Added
+- `skills/memory-reflect/SKILL.md` introducing `Retain / Recall / Reflect` Mental Models / Observations with evidence links and read/write separation (inspired by `hindsightai/hindsight`, MIT).
+- Bi-temporal timestamp rules (`valid_at` vs. `recorded_at`) and read/write separation guidelines in `dmae-memory/SKILL.md` and `open-loops/SKILL.md`.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.2.0` GitHub Release.
+
 ## [0.1.1] - 2026-12-25
 
 ### Fixed

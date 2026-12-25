@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "module": "dmae-memory",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "autoExecuteScripts": false,
   "skills": [
     {
@@ -36,6 +36,13 @@
       "name": "context-compaction",
       "source": "skills/context-compaction/SKILL.md",
       "target": "~/workspace/custom-skills/context-compaction/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "memory-reflect",
+      "source": "skills/memory-reflect/SKILL.md",
+      "target": "~/workspace/custom-skills/memory-reflect/SKILL.md",
       "required": false,
       "mode": "on-demand"
     }

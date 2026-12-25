@@ -16,13 +16,13 @@ Extracted and generalized from **Cyrene-Agent** (DMAE v5.1, L0/L1/L2, Wiki Claim
 
 ---
 
-## Safe Installation Workflow (v0.1.1)
+## Safe Installation Workflow (v0.2.0)
 
 No scripts are executed automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-1. **Read-only inspect** (pinned release tag `v0.1.1`):
+1. **Read-only inspect** (pinned release tag `v0.2.0`):
    ```bash
-   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/dmae-memory.git
+   git clone --branch v0.2.0 --depth 1 https://github.com/4yuying/dmae-memory.git
    ```
    Review `install-manifest.json`, `docs/MUSE_COEXISTENCE.md`, and the skills you plan to install.
 2. **Back up** your current `MEMORY.md` (e.g., `MEMORY.backup.md`).
@@ -73,7 +73,8 @@ dmae-memory/
 │   ├── open-loops/SKILL.md         # Optional unfinished thread tracking
 │   ├── facts-review/SKILL.md       # On-demand memory audit, merge & dedup
 │   ├── migrate-memory/SKILL.md     # On-demand export prompt from other AIs
-│   └── context-compaction/SKILL.md # On-demand long-thread compaction
+│   ├── context-compaction/SKILL.md # On-demand long-thread compaction
+│   └── memory-reflect/SKILL.md     # On-demand Mental Models & Reflect pass
 └── dmae-lite/
     ├── validate-memory.mjs         # Zero-dependency MEMORY.md validator
     ├── dmae.mjs                    # DMAE v5.1 activation engine & demo

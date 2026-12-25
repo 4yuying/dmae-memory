@@ -30,7 +30,13 @@ Before writing a new memory that overlaps with an existing one:
 2. For preference evolution: mark the old claim `historical` and add the new one as `current` with a date.
 3. For direct unresolved conflict: mark `uncertain` and ask one brief clarifying question instead of silently overwriting.
 
-## 4. Dynamic Recall Priority (Active / Dormant / Archived)
+## 4. Bi-Temporal Timestamps & Read/Write Separation
+- Track two distinct dates when they differ:
+  - **`valid_at`**: when the fact actually happened or took effect (e.g., *"moved to Taipei in 2026-06"*).
+  - **`recorded_at`**: when the user mentioned it (e.g., *"2026-12-25"*).
+- **Read/write separation**: during casual chat, default to *reading* memory; only *write* durable updates from grounded user statements or explicit reflection steps (`memory-reflect`). Never save joking/speculative remarks as hard facts.
+
+## 5. Dynamic Recall Priority (Active / Dormant / Archived)
 - Prioritize **L0**, pinned facts, and **Active** L2 entries tied to the current topic.
 - **Wake-Up**: If the user brings up a long-forgotten (`Archived` or `Dormant`) topic, treat it as important and promote it back to `Active`.
 - **Anti-Spam**: Do not over-boost a trivial memory just because the same keyword appeared repeatedly in the last few turns.

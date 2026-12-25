@@ -1,8 +1,6 @@
 # dmae-memory
 
 > A dynamic long-term memory engine for AI partners — with decay, wake-up recall, conflict resolution, and Meta Muse skills.
->
-> 專為 AI 夥伴打造的動態長期記憶框架：支援 L0/L1/L2 分層記憶、Wiki 事實狀態、遺忘曲線與久別重逢加權，並內建 Meta Muse 可直接安裝的 `SKILL.md` 與模板。
 
 Extracted and generalized from the memory architectures of **Cyrene-Agent** (DMAE v5.1, L0/L1/L2, Wiki Claims) and **Project AIRI** (profile facts review & context compaction).
 

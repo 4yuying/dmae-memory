@@ -7,6 +7,11 @@ description: Provide a bilingual (English / Traditional Chinese) prompt that use
 
 Help users move their existing memory from another AI assistant into Meta Muse cleanly without losing evidence or importing fluff.
 
+## When NOT to use
+- Importing a SillyTavern / Character Card V2/V3 JSON or PNG (use `muse-card-converter`).
+- Routine updates to an already-set-up `MEMORY.md` (use `dmae-memory`).
+- Copying raw secrets or private chats you do not want stored in Muse.
+
 ## Step 1: Give the User the Export Prompt
 Offer the prompt in the user's preferred language:
 

@@ -7,6 +7,11 @@ description: Track ongoing threads, unfinished promises, and social context usin
 
 Beyond durable facts (`L0`) and working goals (`L1`), track conversational threads that stay open across days—like an upcoming interview, a repair waiting on a callback, or a recommendation the user planned to try.
 
+## When NOT to use
+- Permanent profile facts or stable preferences (use `dmae-memory` L0/Wiki Claims).
+- Completed tasks already answered in the current conversation.
+- When the user explicitly asks not to follow up or check back in.
+
 ## Atom Types
 - **`long_term`**: Stable social facts (e.g., close friend/pet names, recurring family routines).
 - **`short_term`**: Temporary state with an expiry window (e.g., "busy with finals until Friday").

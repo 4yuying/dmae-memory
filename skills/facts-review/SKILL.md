@@ -7,6 +7,11 @@ description: Audit, merge, deduplicate, and clean up a noisy list of stored user
 
 When asked to review, clean up, or audit stored memories (`MEMORY.md` or imported notes), follow these rules strictly:
 
+## When NOT to use
+- Normal single-turn memory updates during casual chat.
+- Rewriting `SOUL.md` persona or tone preferences (use `muse-soul-kit`).
+- Deleting entries without showing the user what will be merged or removed first.
+
 ## 1. Allowed Categories
 Sort facts into:
 - `demographics` (name, locale, role, stable background)

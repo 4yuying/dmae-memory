@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "module": "dmae-memory",
+  "version": "0.1.0",
+  "autoExecuteScripts": false,
+  "skills": [
+    {
+      "name": "dmae-memory",
+      "source": "skills/dmae-memory/SKILL.md",
+      "target": "~/workspace/custom-skills/dmae-memory/SKILL.md",
+      "required": true,
+      "mode": "core"
+    },
+    {
+      "name": "open-loops",
+      "source": "skills/open-loops/SKILL.md",
+      "target": "~/workspace/custom-skills/open-loops/SKILL.md",
+      "required": false,
+      "mode": "optional"
+    },
+    {
+      "name": "facts-review",
+      "source": "skills/facts-review/SKILL.md",
+      "target": "~/workspace/custom-skills/facts-review/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "migrate-memory",
+      "source": "skills/migrate-memory/SKILL.md",
+      "target": "~/workspace/custom-skills/migrate-memory/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    },
+    {
+      "name": "context-compaction",
+      "source": "skills/context-compaction/SKILL.md",
+      "target": "~/workspace/custom-skills/context-compaction/SKILL.md",
+      "required": false,
+      "mode": "on-demand"
+    }
+  ],
+  "modifiedFiles": [
+    {
+      "target": "MEMORY.md",
+      "action": "merge-with-backup",
+      "sources": [
+        "templates/MEMORY.lite.md",
+        "templates/MEMORY.template.md"
+      ],
+      "note": "Start with MEMORY.lite.md for simple setups or merge alongside Muse native Facts/Preferences/Commitments per docs/MUSE_COEXISTENCE.md."
+    }
+  ],
+  "scripts": [
+    {
+      "path": "dmae-lite/dmae.mjs",
+      "autoExecuted": false,
+      "purpose": "Manual zero-dependency DMAE v5.1 activation math demo/library."
+    },
+    {
+      "path": "dmae-lite/sim.mjs",
+      "autoExecuted": false,
+      "purpose": "Manual retention / wake-up / anti-spam simulator."
+    },
+    {
+      "path": "dmae-lite/conflict-score.mjs",
+      "autoExecuted": false,
+      "purpose": "Manual memory conflict priority scorer."
+    },
+    {
+      "path": "dmae-lite/validate-memory.mjs",
+      "autoExecuted": false,
+      "purpose": "Manual read-only MEMORY.md schema validator."
+    }
+  ]
+}

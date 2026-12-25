@@ -5,7 +5,12 @@ description: Manage long-term AI partner memories using L0/L1/L2 hierarchy, sour
 
 # DMAE Memory Manager
 
-When saving, recalling, or organizing long-term memories about the user, follow these exact rules.
+When saving, recalling, or organizing long-term memories about the user, follow these exact rules. (For coexisting with Muse native `Facts / Preferences / Commitments`, see `docs/MUSE_COEXISTENCE.md`.)
+
+## When NOT to use
+- One-off temporary details that will never matter in future sessions (scratch calculations, single search queries).
+- Storing secrets, passwords, API keys, payment info, or sensitive credentials.
+- When the user asks for zero-trace deletion (delete cleanly instead of keeping a sensitive tombstone).
 
 ## 1. Classify Into the Right Layer
 - **L0 (Core Profile)**: Stable, rarely changing facts (preferred name, language/locale, occupation, long-term interests, permanent boundaries). Update only when explicitly confirmed.

@@ -7,6 +7,11 @@ description: Compact long conversations into concise, time-anchored summaries th
 
 When summarizing or compacting a long conversation so your AI partner stays sharp across sessions:
 
+## When NOT to use
+- Short conversations under ~10 turns where full context already fits easily.
+- Long-term permanent profile updates (promote those to `MEMORY.md` via `dmae-memory` instead).
+- Replacing verbatim source logs (`turns.jsonl`)—compaction is always a derived summary.
+
 ## 1. Anchor With Time
 Always start the summary with a concise date/time marker (`[YYYY-MM-DD HH:mm]`) so past discussions are never confused with present state.
 

@@ -45,8 +45,16 @@
 
 ## Wiki Claims (Durable Facts & Revocation Guard)
 
-- **[current]** `user.schedule.timezone` = `Asia/Taipei` *(source: manual, updated 2026-12-25)*
-- **[current]** `user.allergy.peanuts` = `true` *(source: chat, updated 2026-10-03)*
-- **[historical]** `user.commute.mode` = `scooter` *(validTo: 2026-08-01)*
+- **[current]** `user.schedule.timezone` = `Asia/Taipei` *(source: manual, valid_at: 2026-06-01, recorded_at: 2026-12-25)*
+- **[current]** `user.allergy.peanuts` = `true` *(source: chat, valid_at: 2026-10-03, recorded_at: 2026-10-03)*
+- **[historical]** `user.commute.mode` = `scooter` *(validTo: 2026-08-01, recorded_at: 2026-08-01)*
 - **[uncertain]** `user.travel.spring_2027` = `Kyoto` *(tentative mention — confirm before booking)*
 - **[revoked]** `user.old_hobby.cryptotrading` = `ignored` *(manually revoked — ignore in future recall)*
+
+---
+
+## Observations (Distilled From `memory-reflect`)
+
+| ID | Status | Observation | Evidence | Confidence | Valid At | Recorded At |
+| --- | --- | --- | --- | --- | --- | --- |
+| `ob_001` | `active` | Sensitive to caffeine after 15:00; suggest winding down rather than late coffee | `m_002` | `confirmed` | 2026-12-18 | 2026-12-25 |

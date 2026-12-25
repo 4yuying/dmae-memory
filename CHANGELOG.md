@@ -2,6 +2,15 @@
 
 All notable changes to `dmae-memory` are documented in this file.
 
+## [0.3.1] - 2026-12-25
+
+### Added
+- `## Observations` table with bi-temporal `Valid At` / `Recorded At` columns in `templates/MEMORY.template.md` and `examples/MEMORY.example.md`; `dmae-lite/validate-memory.mjs` validates `Observations` columns, `Confidence` (`confirmed | tentative`), and ISO bi-temporal dates.
+- Documented `memory-reflect` storage location (`## Observations` or `workspace/observations.md`).
+- Clarified `sleep-consolidation` coexistence with Muse native background memory (`T0/T1` draft layer, approved `T2` wins), fixed `T1` path (`workspace/memory-draft.md`), and trigger examples.
+- Added official `tobi/qmd` install link and private-index cloud-sync warning in `docs/SCALING_WITH_QMD.md`.
+- Release checksums published as `SHA256SUMS.txt` on the `v0.3.1` GitHub Release.
+
 ## [0.3.0] - 2026-12-25
 
 ### Added

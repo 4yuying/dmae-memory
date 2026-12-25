@@ -14,13 +14,13 @@
 
 ---
 
-## 安全安裝流程（固定版本 `v0.3.0`）
+## 安全安裝流程（固定版本 `v0.3.1`）
 
 本專案**不會自動執行任何腳本**（詳見 [`install-manifest.json`](./install-manifest.json)）。
 
-1. **唯讀審查**（固定 tag `v0.3.0`）：
+1. **唯讀審查**（固定 tag `v0.3.1`）：
    ```bash
-   git clone --branch v0.3.0 --depth 1 https://github.com/4yuying/dmae-memory.git
+   git clone --branch v0.3.1 --depth 1 https://github.com/4yuying/dmae-memory.git
    ```
    先檢視 `install-manifest.json` 與 `docs/MUSE_COEXISTENCE.md`。
 2. **備份**既有 `MEMORY.md`（例如另存為 `MEMORY.backup.md`）。

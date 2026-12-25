@@ -46,8 +46,19 @@
 
 ## Wiki Claims (Durable Facts & Revocation Guard)
 <!-- Status: current | historical | uncertain | revoked -->
+<!-- Include bi-temporal dates when event time differs from mention time: valid_at / recorded_at -->
 <!-- If a claim is marked `revoked` (manually deleted/corrected by user), NEVER resurrect it from old chats. -->
 
-- **[current]** `user.schedule.timezone` = `GMT+8` *(source: manual, updated YYYY-MM-DD)*
-- **[historical]** `user.example_past_role` = `[old value]` *(validTo: YYYY-MM-DD)*
+- **[current]** `user.schedule.timezone` = `GMT+8` *(source: manual, valid_at: YYYY-MM-DD, recorded_at: YYYY-MM-DD)*
+- **[historical]** `user.example_past_role` = `[old value]` *(validTo: YYYY-MM-DD, recorded_at: YYYY-MM-DD)*
 - **[revoked]** `user.example_removed_fact` = `[do not use]` *(manually revoked — ignore in future recall)*
+
+---
+
+## Observations (Distilled From `memory-reflect`)
+<!-- Optional section (or store in `workspace/observations.md`). -->
+<!-- Status: active | historical | revoked | Confidence: confirmed | tentative -->
+
+| ID | Status | Observation | Evidence | Confidence | Valid At | Recorded At |
+| --- | --- | --- | --- | --- | --- | --- |
+| `ob_001` | `active` | [Example: Prefers winding down instead of late caffeine tips] | `m_001` | `tentative` | [YYYY-MM-DD] | [YYYY-MM-DD] |

@@ -2,7 +2,7 @@
 
 Once your `partner-diary/`, archived `MEMORY.md` logs, or Obsidian study notes grow past **100+ Markdown files**, stuffing everything into context breaks down.
 
-A lightweight, local-first option is **[`tobi/qmd`](https://github.com/tobi/qmd)** *(MIT)* — a standalone CLI search engine for Markdown collections that combines:
+A lightweight, local-first option is **[`tobi/qmd`](https://github.com/tobi/qmd)** *(MIT)* — see the [official `qmd` README & install guide](https://github.com/tobi/qmd#readme). It combines:
 1. **BM25** full-text keyword search
 2. **Local vector similarity** search
 3. **Query expansion + Reciprocal Rank Fusion (RRF)**
@@ -20,4 +20,4 @@ workspace/
 └── archive/turns.jsonl       # Append-only source of truth (never truncated)
 ```
 
-> **Privacy reminder**: Keep personal archives and indexes strictly local—never commit them to public repositories.
+> **Privacy reminder**: The `qmd` index embeds text from your private diary and memory notes. Keep both your archives and search index strictly local—**never commit them to public repositories or sync them to public cloud drives**.

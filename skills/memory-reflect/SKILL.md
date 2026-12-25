@@ -16,6 +16,9 @@ Inspired by the `Retain / Recall / Reflect` pattern in `hindsightai/hindsight` (
 - During ordinary chat, **read** memories only—do not write speculative inferences mid-banter.
 - Run **Reflect** deliberately (end-of-week, after `facts-review`, or when asked) to promote proven patterns into higher-level Observations.
 
+## Where Observations Are Stored
+- Save distilled entries in the **`## Observations`** table inside `MEMORY.md` (default — validated by `dmae-lite/validate-memory.mjs`), **or** in `workspace/observations.md` if you prefer keeping `MEMORY.md` compact.
+
 ## How to Write an Observation / Mental Model
 Each distilled entry must contain:
 1. **Pattern statement**: one concise, actionable sentence (e.g., *"Sensitive to caffeine after 15:00; suggest winding down rather than coffee late at night."*).

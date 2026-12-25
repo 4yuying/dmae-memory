@@ -1,6 +1,6 @@
 # dmae-memory
 
-**English** | [繁體中文 (台灣)](./README.zh-TW.md)
+**English** | [繁體中文 (台灣)](./README.zh-TW.md) | [日本語](./README.ja.md)
 
 > A dynamic long-term memory engine for AI partners — with decay, wake-up recall, conflict resolution, and Meta Muse skills.
 
@@ -16,13 +16,13 @@ Extracted and generalized from **Cyrene-Agent** (DMAE v5.1, L0/L1/L2, Wiki Claim
 
 ---
 
-## Safe Installation Workflow (v0.1.0)
+## Safe Installation Workflow (v0.1.1)
 
 No scripts are executed automatically (see [`install-manifest.json`](./install-manifest.json)).
 
-1. **Read-only inspect** (pinned release tag `v0.1.0`):
+1. **Read-only inspect** (pinned release tag `v0.1.1`):
    ```bash
-   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/dmae-memory.git
+   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/dmae-memory.git
    ```
    Review `install-manifest.json`, `docs/MUSE_COEXISTENCE.md`, and the skills you plan to install.
 2. **Back up** your current `MEMORY.md` (e.g., `MEMORY.backup.md`).
@@ -41,6 +41,7 @@ No scripts are executed automatically (see [`install-manifest.json`](./install-m
 None of these run automatically during installation. Run them manually when needed:
 
 ```bash
+node dmae-lite/validate-memory.mjs templates/MEMORY.lite.md     # Auto-detects Lite format
 node dmae-lite/validate-memory.mjs examples/MEMORY.example.md   # Validate full MEMORY.md
 node dmae-lite/validate-memory.mjs --self-test                  # Run validator self-test
 node dmae-lite/dmae.mjs --demo                                  # DMAE v5.1 lifecycle demo

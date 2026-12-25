@@ -1,6 +1,6 @@
 # dmae-memory
 
-[English](./README.md) | **繁體中文 (台灣)**
+[English](./README.md) | **繁體中文 (台灣)** | [日本語](./README.ja.md)
 
 > 專為 AI 夥伴打造的動態長期記憶框架：支援 L0/L1/L2 分層、Wiki Claims 防覆蓋、遺忘與久別重逢加權，並附 Meta Muse `SKILL.md` 與驗證工具。
 
@@ -14,13 +14,13 @@
 
 ---
 
-## 安全安裝流程（固定版本 `v0.1.0`）
+## 安全安裝流程（固定版本 `v0.1.1`）
 
 本專案**不會自動執行任何腳本**（詳見 [`install-manifest.json`](./install-manifest.json)）。
 
-1. **唯讀審查**（固定 tag `v0.1.0`）：
+1. **唯讀審查**（固定 tag `v0.1.1`）：
    ```bash
-   git clone --branch v0.1.0 --depth 1 https://github.com/4yuying/dmae-memory.git
+   git clone --branch v0.1.1 --depth 1 https://github.com/4yuying/dmae-memory.git
    ```
    先檢視 `install-manifest.json` 與 `docs/MUSE_COEXISTENCE.md`。
 2. **備份**既有 `MEMORY.md`（例如另存為 `MEMORY.backup.md`）。

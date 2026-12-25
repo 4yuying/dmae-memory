@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "module": "dmae-memory",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "autoExecuteScripts": false,
   "skills": [
     {
@@ -43,12 +43,12 @@
   "modifiedFiles": [
     {
       "target": "MEMORY.md",
-      "action": "merge-with-backup",
+      "action": "pick-one",
       "sources": [
         "templates/MEMORY.lite.md",
         "templates/MEMORY.template.md"
       ],
-      "note": "Start with MEMORY.lite.md for simple setups or merge alongside Muse native Facts/Preferences/Commitments per docs/MUSE_COEXISTENCE.md."
+      "note": "Pick ONE template (Lite OR Full — do NOT merge both). Back up existing MEMORY.md and follow docs/MUSE_COEXISTENCE.md."
     }
   ],
   "scripts": [

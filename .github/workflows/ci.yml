@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Syntax check scripts
+        run: |
+          node --check dmae-lite/dmae.mjs
+          node --check dmae-lite/sim.mjs
+          node --check dmae-lite/conflict-score.mjs
+          node --check dmae-lite/validate-memory.mjs
+      - name: Validate lite template, full template, example & self-test
+        run: |
+          node dmae-lite/validate-memory.mjs templates/MEMORY.lite.md
+          node dmae-lite/validate-memory.mjs templates/MEMORY.lite.md --lite
+          node dmae-lite/validate-memory.mjs templates/MEMORY.template.md
+          node dmae-lite/validate-memory.mjs examples/MEMORY.example.md
+          node dmae-lite/validate-memory.mjs --self-test
+      - name: Run demos
+        run: |
+          node dmae-lite/dmae.mjs --demo >/dev/null
+          node dmae-lite/sim.mjs >/dev/null
+          node dmae-lite/conflict-score.mjs --demo >/dev/null
+      - name: Validate manifest JSON & relative Markdown links
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = require("path");
+            const m = JSON.parse(fs.readFileSync("install-manifest.json", "utf8"));
+            if (m.autoExecuteScripts !== false) throw new Error("autoExecuteScripts must be false");
+            for (const f of fs.readdirSync(".").filter(x => x.endsWith(".md"))) {
+              const txt = fs.readFileSync(f, "utf8");
+              for (const match of txt.matchAll(/\]\((\.\/[^)#]+)\)/g)) {
+                if (!fs.existsSync(path.resolve(match[1]))) throw new Error("Broken link in " + f + ": " + match[1]);
+              }
+            }
+            console.log("Manifest & relative links OK");
+          '
